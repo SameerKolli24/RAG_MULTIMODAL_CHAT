@@ -1,0 +1,16 @@
+langchain
+langchain-openai
+langchain-community
+python-dotenv
+unstructured[all-docs]  # Installs all dependencies for different file types
+faiss-cpu             # A library for efficient similarity search
+pillow
+pymupdf
+pydantic-settings
+python-pptx 
+openpyxl
+pillow
+pytesseract 
+langchain-core
+langchain-text-splitters
+rank_bm25
